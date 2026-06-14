@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amanda & Rafael</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FCFBF8;color:#4d4d4d;font-family:'Montserrat',sans-serif}
+.hero{text-align:center;padding-bottom:40px}
+.hero img{width:100%;max-height:500px;object-fit:cover}
+h1{font-family:'Playfair Display',serif;color:#7C8D73;font-size:4rem;margin:30px 0 10px}
+.sub{color:#7C8D73;font-size:1.5rem}
+.texto{max-width:800px;margin:auto;padding:20px;line-height:1.8}
+.card{max-width:1000px;margin:40px auto;background:white;border-radius:25px;padding:40px;box-shadow:0 5px 20px rgba(0,0,0,.08)}
+.pix-area{display:flex;gap:40px;justify-content:center;flex-wrap:wrap}
+.qr img{width:280px}
+.pix-copy{max-width:450px}
+textarea{width:100%;height:140px;border:1px solid #d8d8d8;border-radius:15px;padding:15px;resize:none}
+button{margin-top:20px;background:#A8BBA3;border:none;color:white;padding:15px 30px;border-radius:12px;cursor:pointer}
+footer{text-align:center;padding:40px;color:#7C8D73}
+</style>
+</head>
+<body>
+<section class="hero">
+<img src="casal.jpg" alt="Amanda e Rafael">
+<h1>AMANDA & RAFAEL</h1>
+<p class="sub">Bem-vindos ao nosso cantinho de presentes!</p>
+<div class="texto">
+<p>Sua presença em nosso casamento é o que mais desejamos e o que tornará esse dia inesquecível.</p>
+<p>Para aqueles que desejarem nos presentear, disponibilizamos abaixo nossa chave Pix.</p>
+</div>
+</section>
+<section class="card">
+<h2 style="text-align:center;color:#7C8D73">🎁 Presente via Pix</h2>
+<div class="pix-area">
+<div class="qr"><img src="qrcode.png" alt="QR Code Pix"></div>
+<div class="pix-copy">
+<textarea id="pix" readonly>00020126650014br.gov.bcb.pix0136c2db955d-bb58-4291-9ac5-3c815cca51450203Pix5204000053039865802BR5925AMANDA_SAKAGUTHI_FIGUEIRE6009ARAGUAINA62130509Casamento6304787C</textarea>
+<button onclick="copiarPix()">📋 Copiar Pix</button>
+</div>
+</div>
+</section>
+<footer><h3>Com carinho, Amanda & Rafael</h3></footer>
+<script>
+function copiarPix(){
+navigator.clipboard.writeText(document.getElementById('pix').value);
+alert('Pix copiado com sucesso!');
+}
+</script>
+</body>
+</html>
